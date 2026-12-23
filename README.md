@@ -23,10 +23,10 @@ Data cleaning, SQL analysis and a Power BI dashboard on 1,000 branches, 10,000 c
 - Some missing values were filled during cleaning.
 
 ## Dashboard
-![Page 1](screenshots/page1.png)
-![Page 2](screenshots/page2.png)
-![Page 3](screenshots/page3.png)
-![Page 4](screenshots/page4.png)
+![Page 1](screenshots/PAGE_1.png)
+![Page 2](screenshots/PAGE_2.png)
+![Page 3](screenshots/PAGE_3.png)
+![Page 4](screenshots/PAGE_4.png)
 
 ## Folders
 | Folder | Contents |
